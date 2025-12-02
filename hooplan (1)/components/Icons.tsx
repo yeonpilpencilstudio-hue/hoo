@@ -1,0 +1,46 @@
+import React from 'react';
+import {
+  Calendar,
+  Clock,
+  MapPin,
+  AlignLeft,
+  X,
+  ChevronLeft,
+  ChevronRight,
+  Plus,
+  Sparkles,
+  ArrowLeft,
+  FilePenLine,
+  Check,
+  Moon,
+  Sun,
+  Loader2,
+  Cloud,
+  CloudRain,
+  CloudSnow,
+  CloudLightning,
+  Gamepad2
+} from 'lucide-react';
+
+export const Icons = {
+  Calendar,
+  Clock,
+  MapPin,
+  AlignLeft,
+  X,
+  ChevronLeft,
+  ChevronRight,
+  Plus,
+  Sparkles,
+  ArrowLeft,
+  FilePenLine,
+  Check,
+  Moon,
+  Sun,
+  Loader2,
+  Cloud,
+  CloudRain,
+  CloudSnow,
+  CloudLightning,
+  Gamepad2
+};

@@ -1,0 +1,7 @@
+{
+  "name": "HooPlan",
+  "description": "A minimalist, floating-design calendar app featuring Hoo AI-powered natural language event scheduling and a unique card-based UI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
